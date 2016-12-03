@@ -23,6 +23,8 @@ R.S. Vose, B.E.Gleason, and T.G. Houston, 2012: Global Historical Climatology Ne
 Daily (GHCN-Daily), Version 3. [indicate subset used following decimal, 
 e.g. Version 3.12]. 
 NOAA National Climatic Data Center. http://doi.org/10.7289/V5D21VHZ [access date].
+
+--------------------------------------------------------------------------------
 --------------------------------------------------------------------------------
 
 I. DOWNLOAD QUICK START
@@ -100,9 +102,9 @@ contains the data for the station with the identification code USC00026481).
 Each record in a file contains one month of daily data.  The variables on each
 line include the following:
 
-------------------------------
+
 Variable   Columns   Type
-------------------------------
+
 ID            1-11   Character
 YEAR         12-15   Integer
 MONTH        16-17   Integer
@@ -122,7 +124,7 @@ VALUE31    262-266   Integer
 MFLAG31    267-267   Character
 QFLAG31    268-268   Character
 SFLAG31    269-269   Character
-------------------------------
+
 
 These variables have the following definitions:
 
@@ -394,9 +396,9 @@ VALUE31 = -9999, MFLAG31 = blank, QFLAG31 = blank, SFLAG31 = blank).
 
 IV. FORMAT OF "ghcnd-stations.txt"
 
-------------------------------
+
 Variable   Columns   Type
-------------------------------
+
 ID            1-11   Character
 LATITUDE     13-20   Real
 LONGITUDE    22-30   Real
@@ -406,7 +408,7 @@ NAME         42-71   Character
 GSN FLAG     73-75   Character
 HCN/CRN FLAG 77-79   Character
 WMO ID       81-85   Character
-------------------------------
+
 
 These variables have the following definitions:
 
@@ -484,12 +486,12 @@ WMO ID     is the World Meteorological Organization (WMO) number for the
 
 V. FORMAT OF "ghcnd-countries.txt"
 
-------------------------------
+
 Variable   Columns   Type
-------------------------------
+
 CODE          1-2    Character
 NAME         4-50    Character
-------------------------------
+
 
 These variables have the following definitions:
 
@@ -504,12 +506,12 @@ NAME       is the name of the country.
 
 VI. FORMAT OF "ghcnd-states.txt"
 
-------------------------------
+
 Variable   Columns   Type
-------------------------------
+
 CODE          1-2    Character
 NAME         4-50    Character
-------------------------------
+
 
 These variables have the following definitions:
 
@@ -523,16 +525,16 @@ NAME       is the name of the state, territory or province.
 
 VII. FORMAT OF "ghcnd-inventory.txt"
 
-------------------------------
+
 Variable   Columns   Type
-------------------------------
+
 ID            1-11   Character
 LATITUDE     13-20   Real
 LONGITUDE    22-30   Real
 ELEMENT      32-35   Character
 FIRSTYEAR    37-40   Integer
 LASTYEAR     42-45   Integer
-------------------------------
+
 
 These variables have the following definitions:
 
